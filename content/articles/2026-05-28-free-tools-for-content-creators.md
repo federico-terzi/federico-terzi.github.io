@@ -2,7 +2,7 @@
 layout: post
 title: "Free Tools for Content Creators"
 author: Federico Terzi
-date: 2026-05-28
+date: 2026-12-18
 categories: video tools content-creation free utilities
 social_title: "Free Tools for Content Creators"
 
@@ -42,6 +42,23 @@ Drop a video and instantly see its frame rate. Useful when you need to confirm w
 **Link:** [borumi.com/tools/video/resolution-checker/](https://borumi.com/tools/video/resolution-checker/)
 
 Shows width, height, quality label (1080p, 4K, etc.), and aspect ratio. A quick sanity check before uploading, especially with screen recordings where export settings can silently downscale things.
+
+## Extract Audio from Video
+
+![Extract Audio from Video](/posts/2026-05-28-free-tools-for-content-creators/image3.png)
+
+**Link:** [creatorsensei.com/tools/video/extract-audio/](https://creatorsensei.com/tools/video/extract-audio/)
+
+Save the audio of any video as an M4A or WAV file. M4A keeps the original quality in a small file, while WAV is uncompressed, which is handy if you want to keep editing the audio. I use it to pull the voiceover out of a recording, to clean it up or reuse it in another video. Supports MP4, MOV, WebM, MKV, and more.
+
+
+## Remove Audio from Video
+
+![Remove Audio from Video](/posts/2026-05-28-free-tools-for-content-creators/image4.png)
+
+**Link:** [creatorsensei.com/tools/video/remove-audio/](https://creatorsensei.com/tools/video/remove-audio/)
+
+Mute a video by removing its audio track. The video isn't re-encoded, so there's no quality loss and it only takes a moment. Useful when you want to add music or a new voiceover, or share a screen recording without the background noise. The file keeps its original format, so a MOV stays a MOV.
 
 
 All tools are completely free and will stay that way. If you have suggestions, feel free to reach out.
